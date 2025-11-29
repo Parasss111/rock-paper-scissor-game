@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stone Paper Scissors Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h2>🪨 Stone ✋ Paper ✂️ Scissors</h2>
+
+  <!-- Game Buttons -->
+  <div class="container1">
+    <button id="stone" class="btn">
+      <h1>Stone</h1>
+    </button>
+    <button id="paper" class="btn">
+      <h1>Paper</h1>
+    </button>
+    <button id="scissors" class="btn">
+      <h1>Scissors</h1>
+    </button>
+  </div>
+
+  <!-- Scoreboard -->
+  <div class="main">
+    <div class="score">
+      <div class="your">
+        <p class="userScore">0</p>
+        <p><u>You</u></p>
+      </div>
+      <div class="comps">
+        <p class="compScore">0</p>
+        <p><u>Computer</u></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Winner Box -->
+  <div class="winner-box" id="winnerBox"></div>
+  <button class="restart-btn" id="restartBtn">🔁 Restart Game</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
